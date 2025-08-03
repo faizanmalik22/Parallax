@@ -1,0 +1,108 @@
+html{
+    box-sizing: border-box;
+}
+
+*,*::after,*::before{
+    /* //read about it */
+    box-sizing: inherit;
+}
+
+body{
+    /* by def givin by browser margin padding we will initily do 0 when we need we will use  */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* //common css */
+.first-image, .second-image, .third-image, .fourth-image{
+    /* do background image to center */
+   background-position:center;
+
+   /* stratch from top */
+   background-size: cover;
+
+   /* fixed the background-image: ; */
+   background-attachment: fixed;
+}
+
+/* //individual css or seting background image */
+
+.first-image{
+    /* //use url function to give url of the image */
+    /* concept:
+    if we use img tag to set image than whatever width and height is image it will get it
+    but here we are using url so whatevr div height it will get that height
+    so if we have 0 height than nothing will show */
+
+  background-image: url(image/img1.jpg);
+  min-height:400px;
+   /* using for bluring range 1 to 0 */
+   opacity:0.8;
+}
+
+.second-image{
+  background-image: url(image/img3.jpg);
+  min-height:400px;
+}
+
+.third-image{
+   background-image: url(image/img4.jpg);
+   min-height:400px;
+}
+
+.fourth-image{
+  background-image: url(image/img2.jpg);
+  min-height:400px;
+   opacity:0.8;
+}
+section{
+    /* //all text allign to center */
+    text-align: center;
+    /* shorthand:  top-bottom, left-right */
+    padding: 3rem 5rem;
+    /* border: 2px solid red; */
+   
+}
+.section-light{
+    background-color: #f4f4f4;
+    color: #0f0f0f;
+}
+
+.section-dark{
+    background-color: #282e34;
+    color: #ddd;
+}
+
+.image{
+    /* //read about it  */
+    /* one possible solution to make text in center */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+
+    /* //sol2 using position*/
+    position: relative;
+}
+
+/* //image class  ke andar jo bhi hai div */
+.image div{
+    position: absolute;
+    /* //it will move from its clossest position element */
+    /* top: 50%;
+    left: 50%; */
+  /* //sol3  giving width=100% now it took it parent 100% width which was image wala div */
+    top: 50%;
+    /* //inspect and see its width and play with it changing to 50% and see the blue region */
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 2rem;
+    /* //space b/w 2 latter */
+    letter-spacing: 8px;
+/* // here we can change the case of text */
+text-transform:uppercase;
+
+
+}
+
